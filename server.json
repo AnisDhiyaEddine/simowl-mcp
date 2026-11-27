@@ -5,9 +5,27 @@
   "description": "Find prepaid travel eSIM plans for 148 countries, check eSIM phone support and estimate trip data.",
   "version": "1.0.0",
   "websiteUrl": "https://simowl.com/ai-assistants",
+  "repository": {
+    "url": "https://github.com/AnisDhiyaEddine/simowl-mcp",
+    "source": "github"
+  },
   "icons": [
-    { "src": "https://simowl.com/icon.svg", "mimeType": "image/svg+xml" },
-    { "src": "https://simowl.com/apple-icon.png", "mimeType": "image/png", "sizes": ["180x180"] }
+    {
+      "src": "https://simowl.com/icon.svg",
+      "mimeType": "image/svg+xml"
+    },
+    {
+      "src": "https://simowl.com/apple-icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "180x180"
+      ]
+    }
   ],
-  "remotes": [{ "type": "streamable-http", "url": "https://simowl.com/mcp" }]
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://simowl.com/mcp"
+    }
+  ]
 }
