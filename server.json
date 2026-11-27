@@ -3,7 +3,7 @@
   "name": "com.simowl/esim",
   "title": "SimOwl travel eSIM",
   "description": "Find prepaid travel eSIM plans for 148 countries, check eSIM phone support and estimate trip data.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://simowl.com/ai-assistants",
   "repository": {
     "url": "https://github.com/AnisDhiyaEddine/simowl-mcp",
